@@ -7,7 +7,7 @@ Enter your income and instantly calculate your total tax based on slab rates.
 
 ## 🌐 Live Demo
 
-https://backgroud-color-changer.netlify.app/
+https://income-tax-calculator-m.netlify.app/
 
 ---
 
